@@ -77,6 +77,28 @@ Built with:
 
 This project is for educational purposes only. All ITIL trademarks and content rights belong to their respective owners.
 
+## 🔒 Privacy & Data Storage
+
+**Data storage is designed to be local only.**
+
+- Email addresses are used for local progress tracking via browser localStorage
+- The application code does not transmit data to external servers
+- No backend database or data collection is configured
+- Progress is stored locally in your browser
+
+**However:**
+- GitHub Pages may collect basic analytics
+- Your company's network monitoring may log web traffic
+- Browser extensions may access localStorage
+- Third-party libraries (charts, icons) are loaded via CDN
+
+**For maximum privacy:**
+- Use the offline downloadable version
+- Review your browser's privacy settings
+- Be aware of your organization's network monitoring policies
+
+Reasonable efforts to protect privacy have been made, but absolute data security in all environments cannot be guaranteed.
+
 ## 🤝 Contributing
 
 Found an error in a question? Have suggestions for improvement? Feel free to open an issue or submit a pull request.
